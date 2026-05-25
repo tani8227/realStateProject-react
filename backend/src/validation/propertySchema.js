@@ -1,0 +1,38 @@
+import Joi from "joi";
+
+const propertySchema = Joi.object({
+    propertyName: Joi.string().required(),
+    propertyType: Joi.string().required(),
+    listingPurpose: Joi.string().required(),
+    listingCategory: Joi.string().required(),
+    propertyStatus: Joi.string().required(),
+    state: Joi.string().required(),
+    city: Joi.string().required(),
+    locality: Joi.string().required(),
+    pinCode: Joi.number().required(),
+    country: Joi.string().required(),
+    ad: Joi.string().required(),
+    totalArea: Joi.string().required(),
+    totalUnits: Joi.number().required(),
+    totalFloors: Joi.number().required(),
+    towers: Joi.number().required(),
+    startingPrice: Joi.string().required(),
+    builderName: Joi.string().required(),
+    yearBuild: Joi.number().required(),
+    description: Joi.string().required(),
+    amenities: Joi.string().required(),
+    configurationName: Joi.string().required(),
+    area: Joi.string().required(),
+    totalUnits: Joi.number().required(),
+    availableUnits: Joi.number().required(),
+    price: Joi.string().required(),
+    configurationImages: Joi.array().items(Joi.object({ id: Joi.string(), url: Joi.string() })).required(),
+    images: Joi.array().items(Joi.object({ id: Joi.string(), url: Joi.string() })).required(),
+    videos: Joi.array().items(Joi.object({ id: Joi.string(), url: Joi.string() })).required(),
+    rera: Joi.array().items(Joi.object({ id: Joi.string(), url: Joi.string() })).required(),
+    floorPlanDocument: Joi.array().items(Joi.object({ id: Joi.string(), url: Joi.string() })).required(),
+    legalNoc: Joi.array().items(Joi.object({ id: Joi.string(), url: Joi.string() })).required(),
+    ownershipProof: Joi.array().items(Joi.object({ id: Joi.string(), url: Joi.string() })).required(),
+});
+
+export default propertySchema;
